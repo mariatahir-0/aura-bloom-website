@@ -1,0 +1,213 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+  body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff;
+      overflow-x: hidden;
+    }
+
+.top-heading {
+  background: #3e2723; 
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  position: sticky;
+  top: 0; 
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f5f5;
+  padding: 10px 40px;
+  border-bottom: 2px solid #3e2723;
+  position: sticky;
+  top: 28px; /* top-heading ke neeche fix ho */
+  z-index: 999;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  color: #3e2723;
+  font-family: 'Great Vibes', cursive;
+}
+
+.search-bar {
+  flex: 1;
+  margin: 0 40px;
+}
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav-icons a {
+  position: relative;
+  color: #3e2723;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-icons a span {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #3e2723;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Menu sticky */
+.menu {
+  display: flex;
+  justify-content: center;
+  background: #3e2723;
+  padding: 10px 0;
+  position: sticky;
+  top: 78px; 
+  z-index: 998;
+}
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: #ffcc80; 
+}
+
+.giftsets-section h2{
+    font-family: 'Cinzel Decorative', serif;
+      font-size: 56px;
+      text-align: center;
+      margin-top: 2cm;
+}
+.giftsets-section p{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 19px;
+    margin-top: -7px;
+}
+.giftsets-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; 
+  margin: 20px 0;
+  padding: 0 20px;
+  gap: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.gift-card {
+  flex: 1 1 calc(25% - 20px); 
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Card content center align */
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.gift-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.gift-card img {
+  width: 100%;
+  height: 300px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.gift-card h3 {
+  font-size: 18px;
+  margin: 20px 0 5px 0;
+}
+.gift-card p{
+    margin-top: 10px;
+}
+.gift-card .desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+  padding: 0 5px;
+}
+
+.price {
+  margin: 10px 0;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 8px;
+  margin-top: -5px;
+}
+
+.new-price {
+  font-weight: bold;
+  color: #d32f2f;
+  margin-top: -5px;
+}
+
+.add-cart {
+  background: #000;
+  margin-top: 20px;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: auto; /* Push button to bottom */
+}
+
+.add-cart:hover {
+  background: #444;
+}
+
+.sale-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #d32f2f;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
+

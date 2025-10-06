@@ -1,0 +1,279 @@
+<!-- Save this as: blog2.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfume Gift Ideas - Aura Bloom</title>
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cinzel+Decorative:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Discover thoughtful perfume gift ideas with Aura Bloom for every special occasion.">
+  <style>
+    :root {
+      --primary:#ff758c;
+      --accent:#ff4d6d;
+      --bg:#fffafc;
+      --text:#333;
+    }
+     *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  
+  
+ 
+
+.top-heading {
+  background: #3e2723; 
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  position: sticky;
+  top: 0; 
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f5f5;
+  padding: 10px 40px;
+  border-bottom: 2px solid #3e2723;
+  position: sticky;
+  top: 28px; /* top-heading ke neeche fix ho */
+  z-index: 999;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  color: #3e2723;
+  font-family: 'Great Vibes', cursive;
+}
+
+.search-bar {
+  flex: 1;
+  margin: 0 40px;
+}
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav-icons a {
+  position: relative;
+  color: #3e2723;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-icons a span {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #3e2723;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Menu sticky */
+.menu {
+  display: flex;
+  justify-content: center;
+  background: #3e2723;
+  padding: 10px 0;
+  position: sticky;
+  top: 78px; /* heading + navbar ke niche fix ho */
+  z-index: 998;
+}
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: #ffcc80; 
+}
+
+    body {
+      margin:0;
+  font-family: 'Segoe UI', sans-serif;
+      background: #fff;
+      color:var(--text);
+    }
+    .site-wrap {
+      max-width:1000px;
+      margin:40px auto;
+      padding:20px;
+    }
+    .breadcrumb {
+      font-size:14px;
+      color:#777;
+      margin-bottom:14px;
+    }
+    .blog-detail h1 {
+      font-size:42px;
+        font-family: 'Great Vibes', cursive;
+      margin:6px 0 18px;
+      color:#222;
+    }
+    .meta {
+      font-size:13px;
+      color:#888;
+      margin-bottom:20px;
+    }
+    .blog-detail img {
+      width:100%;
+      height:420px;
+      object-fit:cover;
+      border-radius:12px;
+      margin-bottom:20px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    }
+    .blog-detail p, .blog-detail li {
+      font-size:16px;
+      line-height:1.8;
+      margin-bottom:16px;
+      color:#444;
+    }
+    .blog-detail ul {
+      margin-left:20px;
+      margin-bottom:20px;
+    }
+    .highlight {
+      background:#ffcc80;;
+      border-left:4px solid var(--primary);
+      padding:12px 16px;
+      border-radius:8px;
+      margin:18px 0;
+    }
+    .back-btn {
+      display:inline-block;
+      padding:10px 16px;
+      background:#8c4902;
+      color:#fff;
+      text-decoration:none;
+      border-radius:8px;
+      margin-top:20px;
+      transition:background .25s;
+    }
+    .back-btn:hover { background:#cf8f4b; }
+    @media(max-width:700px){
+      .blog-detail img { height:250px; }
+    }
+  </style>
+</head>
+<body>
+<div class="top-heading">
+    Welcome to the House of Fragrance
+  </div>
+  <div class="navbar">
+    <div class="logo">Aura Bloom</div>
+   <div class="search-bar">
+  <form id="navbar-search">
+    <input type="text" placeholder="Search perfumes..." />
+  </form>
+</div>
+  <div class="nav-icons">
+ 
+  <a href="wishlist.html">❤️ <span id="wishlist">0</span></a>
+  <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+</div>
+
+  </div>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="men.html">For Men</a>
+    <a href="women.html">For Women</a>
+    <a href="brands.html">Brands</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="gifts.html">Gift Sets</a>
+      <a href="contact.html">Contact us</a>
+  </div>
+
+  <div class="site-wrap">
+    <div class="breadcrumb">
+      <a href="index.html" style="color:#777;text-decoration:none;">Home</a> › 
+      <a href="index.html#blog" style="color:#777;text-decoration:none;">Blog</a> › 
+      Perfume Gift Ideas
+    </div>
+
+    <article class="blog-detail">
+      <h1>Perfume Gift Ideas</h1>
+      <div class="meta">By Aura Bloom · March 12, 2025 · 3 min read</div>
+
+      <img src="perimg/no2.jpg" alt="Perfume Gift">
+
+      <p>Finding the perfect gift isn’t always easy, but a perfume can speak the language of love, care, and thoughtfulness. Aura Bloom brings you fragrances that make timeless gifts for every occasion.</p>
+
+      <div class="highlight">
+        🎁 <strong>Why Perfume?</strong> — A scent lasts long after the celebration ends, reminding your loved one of you every time they wear it.
+      </div>
+
+      <h3>Gift Ideas You’ll Love</h3>
+      <ul>
+        <li><strong>Romantic Scents:</strong> Floral or musky perfumes are perfect for anniversaries and Valentine’s Day.</li>
+        <li><strong>Festive Picks:</strong> Choose luxury blends for Eid, Christmas, or New Year gifting.</li>
+        <li><strong>Everyday Freshness:</strong> Light citrus or aquatic fragrances are ideal for daily wear gifts.</li>
+        <li><strong>Exclusive Editions:</strong> Limited edition bottles make premium, memorable presents.</li>
+      </ul>
+
+      <p>No matter the occasion, Aura Bloom’s elegant packaging and unique aromas ensure your gift feels personal and special.</p>
+
+      <a class="back-btn" href="blogs.html">← Back to Blog</a>
+    </article>
+  </div>
+<script>
+  document.getElementById('navbar-search').addEventListener('submit', function(e) {
+    e.preventDefault(); 
+    const query = this.querySelector('input').value.toLowerCase().trim();
+
+    
+    if(query.includes('men')) {
+        window.location.href = 'men.html';
+    } 
+    else if(query.includes('women')) {
+        window.location.href = 'women.html';
+    }
+     else if(query.includes('rahwa')) {
+        window.location.href = 'rahwa.html';
+    }
+     else if(query.includes('chanel')) {
+        window.location.href = 'chanel.html';
+    }
+     else if(query.includes('tom ford')) {
+        window.location.href = 'tomford.html';
+    } else if(query.includes('dior')) {
+        window.location.href = 'dior.html';
+    } else if(query.includes('gucci')) {
+        window.location.href = 'gucci.html';
+    } else if(query.includes('gift')) {
+        window.location.href = 'gifts.html';
+    } else {
+        alert('No matching section found!');
+    }
+    
+});
+</script>
+</body>
+</html>

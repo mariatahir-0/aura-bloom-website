@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Understanding Fragrance Notes - Aura Bloom</title>
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cinzel+Decorative:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Understand perfume fragrance notes: top, heart, and base notes that make every scent unique.">
+  <style>
+    :root {
+      --primary:#ff758c;
+      --accent:#ff4d6d;
+      --bg:#fffafc;
+      --text:#333;
+    }
+     *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  
+  
+ 
+
+.top-heading {
+  background: #3e2723; 
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  position: sticky;
+  top: 0; 
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f5f5;
+  padding: 10px 40px;
+  border-bottom: 2px solid #3e2723;
+  position: sticky;
+  top: 28px; /* top-heading ke neeche fix ho */
+  z-index: 999;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  color: #3e2723;
+  font-family: 'Great Vibes', cursive;
+}
+
+.search-bar {
+  flex: 1;
+  margin: 0 40px;
+}
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav-icons a {
+  position: relative;
+  color: #3e2723;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-icons a span {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #3e2723;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Menu sticky */
+.menu {
+  display: flex;
+  justify-content: center;
+  background: #3e2723;
+  padding: 10px 0;
+  position: sticky;
+  top: 78px; /* heading + navbar ke niche fix ho */
+  z-index: 998;
+}
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: #ffcc80; 
+}
+
+    body {
+      margin:0;
+    font-family: 'Segoe UI', sans-serif;
+      background: #fff;
+      color:var(--text);
+    }
+    .site-wrap {
+      max-width:1000px;
+      margin:40px auto;
+      padding:20px;
+    }
+    .breadcrumb {
+      font-size:14px;
+      color:#777;
+      margin-bottom:14px;
+    }
+ 
+    .blog-detail h1 {
+      font-size:32px;
+      margin:6px 0 18px;
+      color:#3e2723;
+      font-family: 'Cinzel Decorative', serif;
+    }
+    .meta {
+      font-size:13px;
+      color:#888;
+      margin-bottom:20px;
+    }
+    .blog-detail img {
+      width:600px;
+      height:520px;
+      object-fit:cover;
+      border-radius:12px;
+      margin-bottom:20px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    }
+    .blog-detail p, .blog-detail li {
+      font-size:16px;
+      line-height:1.8;
+      margin-bottom:16px;
+      color:#444;
+    }
+    .blog-detail ul {
+      margin-left:20px;
+      margin-bottom:20px;
+    }
+    .highlight {
+      background:#3e2723;
+      border-left:4px solid var(--primary);
+      padding:12px 16px;
+      color: #fff;
+      border-radius:8px;
+      margin:18px 0;
+    }
+    .back-btn {
+      display:inline-block;
+      padding:10px 16px;
+      background:#653606;
+      color:#fff;
+      text-decoration:none;
+      border-radius:8px;
+      margin-top:20px;
+      transition:background .25s;
+    }
+    .back-btn:hover { background:#ce8841; }
+    @media(max-width:700px){
+      .blog-detail img { height:250px; }
+    }
+  </style>
+</head>
+<body>
+ <div class="top-heading">
+    Welcome to the House of Fragrance
+  </div>
+  <div class="navbar">
+    <div class="logo">Aura Bloom</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search perfumes...">
+    </div>
+  <div class="nav-icons">
+ 
+  <a href="wishlist.html">❤️ <span id="wishlist">0</span></a>
+  <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+</div>
+
+  </div>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="men.html">For Men</a>
+    <a href="women.html">For Women</a>
+    <a href="brands.html">Brands</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="gifts.html">Gift Sets</a>
+      <a href="contact.html">Contact us</a>
+  </div>
+
+  <div class="site-wrap">
+    <div class="breadcrumb">
+      <a href="index.html" style="color:#777;text-decoration:none;">Home</a> › 
+      <a href="index.html#blog" style="color:#777;text-decoration:none;">Blog</a> › 
+   
+    </div>
+
+    <article class="blog-detail">
+      <h1>Understanding Fragrance Notes</h1>
+      <div class="meta">By Aura Bloom · March 15, 2025 · 4 min read</div>
+
+      <img src="perimg/notes.webp" alt="Fragrance Notes">
+
+      <p>Every perfume tells a story through layers of scents called fragrance notes. These notes define how a perfume smells when first applied and how it evolves over time.</p>
+
+      <div class="highlight">
+        🌸 <strong>Fragrance Pyramid:</strong> Perfumes are crafted in three layers — top, heart, and base notes — that blend together beautifully.
+      </div>
+
+      <h3>1. Top Notes</h3>
+      <p>The very first impression of a perfume. They are light, refreshing, and evaporate quickly.</p>
+      <ul>
+        <li>Citrus (lemon, bergamot)</li>
+        <li>Fruity (apple, berries)</li>
+        <li>Fresh herbs (mint, lavender)</li>
+      </ul>
+
+      <h3>2. Heart (Middle) Notes</h3>
+      <p>The core of the fragrance that defines its character. They appear once top notes fade.</p>
+      <ul>
+        <li>Floral (rose, jasmine, lily)</li>
+        <li>Spices (cinnamon, cardamom)</li>
+      </ul>
+
+      <h3>3. Base Notes</h3>
+      <p>The lasting foundation of the perfume that lingers for hours.</p>
+      <ul>
+        <li>Woody (sandalwood, cedar)</li>
+        <li>Amber, vanilla, musk</li>
+      </ul>
+
+      <p>Together, these layers create a complete fragrance experience that makes perfumes unique and unforgettable.</p>
+
+      <a class="back-btn" href="blogs.html">← Back to Blog</a>
+    </article>
+  </div>
+
+</body>
+</html>

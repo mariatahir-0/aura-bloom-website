@@ -1,0 +1,417 @@
+
+  body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff;
+      overflow-x: hidden;
+    }
+
+.top-heading {
+  background: #3e2723; 
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  position: sticky;
+  top: 0; 
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f5f5;
+  padding: 10px 40px;
+  border-bottom: 2px solid #3e2723;
+  position: sticky;
+  top: 28px; 
+  z-index: 999;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  color: #3e2723;
+  font-family: 'Great Vibes', cursive;
+}
+
+.search-bar {
+  flex: 1;
+  margin: 0 40px;
+}
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav-icons a {
+  position: relative;
+  color: #3e2723;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-icons a span {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #3e2723;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  background: #3e2723;
+  padding: 10px 0;
+  position: sticky;
+  top: 78px;
+  z-index: 998;
+}
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: #ffcc80; 
+}
+
+    .perfume-section {
+      max-width: 1200px;
+      margin: auto;
+   
+    }
+
+    .perfume-section h2 {
+     font-family: 'Cinzel Decorative', serif;
+  font-size: 39px;
+  color: #3e2723;
+  margin-top: 1cm;
+   
+    }
+
+    .perfume-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+margin-top: 30px;
+    }
+
+    .perfume-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .perfume-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .perfume-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 20px;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+      color: #222;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #331201;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+    }
+
+    .wishlist {
+      margin-top: auto;
+      align-self: flex-start;
+      background: #f4d4da;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      cursor: pointer;
+      color: #b76e79;
+      font-weight: bold;
+      transition: background 0.2s ease;
+    }
+
+    .wishlist:hover {
+      background: #b76e79;
+      color: #fff;
+    }
+
+
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url('perimg/womenn.jpg') no-repeat center center/cover;
+  overflow: hidden;
+     
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(183, 110, 121, 0.35); /* rose-tinted overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+    font-family: 'Cinzel Decorative', serif;
+
+
+  letter-spacing: 2px;
+  margin: 0;
+ text-shadow: 2px 2px 5px black;
+  color: #fff;
+  animation: fadeInDown 2s ease-in-out;
+}
+
+.hero-content p {
+  margin-top: 16px;
+  font-size: 22px;
+   text-shadow: 2px 2px 5px black;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+  max-width: 600px;
+  line-height: 1.5;
+  color: #f4d4da;
+  animation: fadeInUp 2s ease-in-out;
+}
+
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:768px) {
+  .hero-content h1 { font-size: 38px; }
+  .hero-content p { font-size: 16px; }
+}
+
+:root{
+  --bg:#fff;
+  --accent:#b76e79;
+  --muted:#6b6666;
+  --card:#ffffff;
+  --shadow: 0 8px 28px rgba(12,12,12,0.06);
+  --radius:14px;
+}
+
+
+.women-perfumes{
+  padding:60px 20px;
+  text-align:center;
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.section-title{
+ font-size: 53px;
+    font-family: 'Cinzel Decorative', serif;
+   color: #3e2723;
+  margin-bottom:34px;
+  display:inline-block;
+  position:relative;
+
+}
+.section-title::after{
+  content:"";
+  display:block;
+  width:64px;
+  height:4px;
+  background:var(--accent);
+  margin:10px auto 0;
+  border-radius:3px;
+}
+
+.rivew-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap:28px;
+}
+
+
+.review-card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:18px;
+  text-align:left;
+  box-shadow:var(--shadow);
+  transition: transform .25s ease, box-shadow .25s ease;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.review-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(12,12,12,0.10);
+}
+
+.review-top{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.avatar{
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid rgba(183,110,121,0.12);
+  flex-shrink:0;
+}
+
+.meta{
+  flex:1;
+}
+.meta .name{
+  font-weight:700;
+  font-size:16px;
+  color:#222;
+}
+.meta .date{
+  font-size:13px;
+  color:var(--muted);
+  margin-top:4px;
+}
+
+/* Stars */
+.rating{
+  display:flex;
+  gap:4px;
+  font-size:18px;
+  color:#ffb400;
+  align-items:center;
+}
+.star.dim{ opacity:.25; color:#ffb400; } 
+
+
+.review-text{
+  margin:0;
+  font-size:15px;
+  color:#333;
+  line-height:1.5;
+  padding-top:6px;
+}
+
+
+.review-footer{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  font-size:13px;
+  color:var(--muted);
+  margin-top:6px;
+}
+.verified{
+  background:rgba(183,110,121,0.08);
+  color:var(--accent);
+  padding:6px 10px;
+  border-radius:8px;
+  font-weight:600;
+}
+
+
+@media (max-width:640px){
+  .section-title{ font-size:24px; }
+  .avatar{ width:60px; height:60px; }
+  .review-card{ padding:14px; }
+}
+.tagline {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.tagline p {
+  font-size: 40px;
+   color: #3e2723;
+  font-family: 'Great Vibes', cursive;
+  
+font-weight: bold;
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #b76e79;
+  width: 0;
+  animation: typing 6s steps(60, end) 1s forwards, blink 0.8s step-end infinite;
+}
+
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+
+}
+
+@keyframes blink {
+  from, to { border-color: transparent; }
+  50% { border-color: #b76e79; }
+}
+
+
